@@ -9,6 +9,8 @@ I started this repo to organise my study notes and practical exercises while lea
 - Store small lab write-ups and scripts I create.
 - Track courses I'm taking and topics I plan to study next.
 
+I'm Moses, a cybersecurity student currently studying Web Application Security and building hands-on labs as I learn.
+
 ## Contents
 - /notes — concise topic notes (networking, cryptography, web security, etc.)
 - /labs — lab write-ups and demo captures (VM steps, commands, screenshots)
@@ -37,6 +39,9 @@ All material here is for learning and defensive study only. Do not use the conte
 
 ## License
 This work is licensed under the MIT License — see LICENSE.
+
+## Notice
+README: drafted with assistance from an AI writing tool. I reviewed and edited this content; it reflects my study notes and plans.
 
 ## Contact
 Moses — GitHub: @Moses-manaath — Email: kmosesmanaath@gmail.com
