@@ -39,4 +39,4 @@ All material here is for learning and defensive study only. Do not use the conte
 This work is licensed under the MIT License — see LICENSE.
 
 ## Contact
-Moses — GitHub: @Moses-manaath
+Moses — GitHub: @Moses-manaath — Email: kmosesmanaath@gmail.com
